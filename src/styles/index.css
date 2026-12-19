@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Times New Roman", serif;
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-ink: #10120e;
+  --color-ink-soft: #181b16;
+  --color-panel: #1d211b;
+  --color-line: #2c3228;
+  --color-paper: #f3efe4;
+  --color-paper-dim: #c9c3b4;
+  --color-mute: #8d887b;
+  --color-lime: #d6ff4a;
+  --color-lime-dim: #9fbf32;
+  --color-cobalt: #4d6dff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+::selection {
+  background: var(--color-lime);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-lime);
+  outline-offset: 3px;
+}
+
+.grain {
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(214, 255, 74, 0.06), transparent 28%),
+    radial-gradient(circle at 80% 0%, rgba(77, 109, 255, 0.08), transparent 24%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.015), transparent 18%);
+}
+
+.rule {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-line), transparent);
+}

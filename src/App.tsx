@@ -1,0 +1,35 @@
+import { About } from './components/about/About'
+import { Contact } from './components/contact/Contact'
+import { Education } from './components/education/Education'
+import { EngineeringLab } from './components/engineering-lab/EngineeringLab'
+import { Experience } from './components/experience/Experience'
+import { Hero } from './components/hero/Hero'
+import { SiteFooter } from './components/layout/SiteFooter'
+import { SiteHeader } from './components/navigation/SiteHeader'
+import { SelectedWork } from './components/projects/SelectedWork'
+import { Toolkit } from './components/skills/Toolkit'
+
+export default function App() {
+  return (
+    <>
+      <a
+        href="#work"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-[60] focus:bg-lime focus:px-3 focus:py-2 focus:text-ink"
+      >
+        Skip to work
+      </a>
+      <SiteHeader />
+      <main>
+        <Hero />
+        <About />
+        <SelectedWork />
+        <EngineeringLab />
+        <Toolkit />
+        <Experience />
+        <Education />
+        <Contact />
+      </main>
+      <SiteFooter />
+    </>
+  )
+}
