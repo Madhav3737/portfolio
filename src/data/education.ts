@@ -29,9 +29,9 @@ export const coursework = [
 
 export const achievements = [
   {
-    title: 'NPTEL: Artificial Intelligence — Search Methods for Problem Solving',
-    detail: 'Elite · 84% · Top 5%',
-    period: 'Jul–Oct 2025',
+    title: 'NPTEL: Foundations of Deep Learning — Concepts and Applications',
+    detail: 'Elite · 93% · Top 1%',
+    period: 'Jan–Apr 2026',
   },
   {
     title: 'NPTEL: Cloud Computing',
@@ -39,14 +39,14 @@ export const achievements = [
     period: 'Jul–Oct 2025',
   },
   {
-    title: 'NPTEL: Foundations of Deep Learning — Concepts and Applications',
-    detail: 'Elite · 93% · Top 1%',
-    period: 'Jan–Apr 2026',
-  },
-  {
     title: 'NPTEL: Statistical Foundation for Big Data Analysis',
     detail: 'Elite · 86% · Top 5%',
     period: 'Jan–Apr 2026',
+  },
+  {
+    title: 'NPTEL: Artificial Intelligence — Search Methods for Problem Solving',
+    detail: 'Elite · 84% · Top 5%',
+    period: 'Jul–Oct 2025',
   },
   {
     title: 'GATE 2026',

@@ -7,19 +7,6 @@ export type SkillGroup = {
 
 export const skillGroups: SkillGroup[] = [
   {
-    id: 'ai',
-    title: 'AI & Intelligence',
-    summary: 'Models, retrieval, and evaluation habits, tied to actual project work.',
-    items: [
-      { name: 'Machine learning', evidence: 'SMS Spam Detector; ML coursework' },
-      { name: 'NLP', evidence: 'SMS preprocessing, TF-IDF, classical classifiers' },
-      { name: 'Computer vision', evidence: 'City Cleanliness YOLO service' },
-      { name: 'RAG', evidence: 'NutriMind retrieval pipeline' },
-      { name: 'LLM applications', evidence: 'NutriMind generation path; internship RAG work' },
-      { name: 'AI evaluation concepts', evidence: 'Qualizeal internship: metrics and test planning' },
-    ],
-  },
-  {
     id: 'backend',
     title: 'Software Engineering',
     summary: 'Full-stack and backend work from verified projects and internship.',
@@ -30,6 +17,19 @@ export const skillGroups: SkillGroup[] = [
       { name: 'REST APIs', evidence: 'NutriMind, cleanliness, internship' },
       { name: 'JWT authentication', evidence: 'NutriMind; internship auth work' },
       { name: 'React / TypeScript', evidence: 'NutriMind and City Cleanliness clients; this portfolio' },
+    ],
+  },
+  {
+    id: 'ai',
+    title: 'AI & Intelligence',
+    summary: 'Models, retrieval, and evaluation habits, tied to actual project work.',
+    items: [
+      { name: 'Machine learning', evidence: 'SMS Spam Detector; ML coursework' },
+      { name: 'NLP', evidence: 'SMS preprocessing, TF-IDF, classical classifiers' },
+      { name: 'Computer vision', evidence: 'City Cleanliness YOLO service' },
+      { name: 'RAG', evidence: 'NutriMind retrieval pipeline' },
+      { name: 'LLM applications', evidence: 'NutriMind generation path; internship RAG work' },
+      { name: 'AI evaluation concepts', evidence: 'Qualizeal internship: metrics and test planning' },
     ],
   },
   {
@@ -44,15 +44,15 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    id: 'physical',
-    title: 'Physical & Connected Systems',
-    summary: 'IoT and control concepts from coursework, plus one compiled microcontroller experiment.',
+    id: 'devops',
+    title: 'DevOps & Software Quality',
+    summary: 'Delivery and testing explored in projects and learning — not production SRE claims.',
     items: [
-      { name: 'IoT architecture', evidence: 'NPTEL Introduction to Internet of Things notes' },
-      { name: 'Sensing and actuation', evidence: 'IoT course notes on sensors and actuators' },
-      { name: 'MQTT / constrained protocols', evidence: 'IoT networking notes: MQTT, CoAP, 6LoWPAN' },
-      { name: 'ESP8266 / NodeMCU', evidence: 'PlatformIO LED-control firmware' },
-      { name: 'Digital logic', evidence: 'DLD coursework' },
+      { name: 'Docker / Compose', evidence: 'NutriMind multi-service setup; Dockerfile exploration (declared)' },
+      { name: 'Container concepts', evidence: 'Images, layers, port mapping — declared study' },
+      { name: 'GitHub Actions', evidence: 'Workflow YAML and CI concepts — declared exploration' },
+      { name: 'Jenkins', evidence: 'Pipeline stages and build automation — declared exploration' },
+      { name: 'Unit testing', evidence: 'Assertions, isolation, CI integration — declared exploration' },
     ],
   },
   {
@@ -68,15 +68,15 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    id: 'devops',
-    title: 'DevOps & Software Quality',
-    summary: 'Delivery and testing explored in projects and learning — not production SRE claims.',
+    id: 'physical',
+    title: 'Physical & Connected Systems',
+    summary: 'IoT and control concepts from coursework, plus one compiled microcontroller experiment.',
     items: [
-      { name: 'Docker / Compose', evidence: 'NutriMind multi-service setup; Dockerfile exploration (declared)' },
-      { name: 'Container concepts', evidence: 'Images, layers, port mapping — declared study' },
-      { name: 'GitHub Actions', evidence: 'Workflow YAML and CI concepts — declared exploration' },
-      { name: 'Jenkins', evidence: 'Pipeline stages and build automation — declared exploration' },
-      { name: 'Unit testing', evidence: 'Assertions, isolation, CI integration — declared exploration' },
+      { name: 'IoT architecture', evidence: 'NPTEL Introduction to Internet of Things notes' },
+      { name: 'Sensing and actuation', evidence: 'IoT course notes on sensors and actuators' },
+      { name: 'MQTT / constrained protocols', evidence: 'IoT networking notes: MQTT, CoAP, 6LoWPAN' },
+      { name: 'ESP8266 / NodeMCU', evidence: 'PlatformIO LED-control firmware' },
+      { name: 'Digital logic', evidence: 'DLD coursework' },
     ],
   },
   {

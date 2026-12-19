@@ -5,7 +5,7 @@ export function Education() {
   return (
     <section id="education" className="section-glow border-t border-line/80 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
-        <SectionHeading index="09" eyebrow="Education and achievements" title="A clean record of study." />
+        <SectionHeading index="03" eyebrow="Education and achievements" title="A clean record of study." />
         <div className="grid gap-10 lg:grid-cols-2">
           <div className="space-y-6">
             {education.map((item) => (

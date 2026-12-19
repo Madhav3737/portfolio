@@ -6,7 +6,7 @@ export function About() {
     <section id="about" className="section-glow border-t border-line/80 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
-          index="02"
+          index="05"
           eyebrow="The engineer behind the code"
           title="I like systems I can open, trace, and rebuild."
         />

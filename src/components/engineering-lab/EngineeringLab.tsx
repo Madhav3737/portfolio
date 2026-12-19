@@ -15,7 +15,7 @@ export function EngineeringLab() {
     <section id="lab" className="section-glow border-t border-line/80 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
-          index="04"
+          index="06"
           eyebrow="Engineering lab"
           title="Things I Couldn't Resist Exploring."
           description="These are experiments, studies, and prototypes. They are not publications."

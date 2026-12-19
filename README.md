@@ -29,7 +29,7 @@ The static site is written to `dist/`.
 
 Most copy lives in `src/data/`:
 
-- `site.ts` — name, headline, email, GitHub, LinkedIn, location
+- `site.ts` — name, headline, email, GitHub, LinkedIn, location, resume path
 - `projects.ts` — selected work
 - `explorations.ts` — Engineering Lab entries
 - `physical.ts` — physical-world section, feedback-loop scenarios, and the NodeMCU experiment
@@ -38,7 +38,7 @@ Most copy lives in `src/data/`:
 - `experience.ts` — internship timeline
 - `education.ts` — education, coursework, achievements
 
-Replace `public/profile.jpg` to change the portrait. Replace `public/favicon.svg` to change the icon.
+Replace `public/profile.jpg` to change the portrait. Replace `public/favicon.svg` to change the icon. The downloadable resume is `public/Appana_Madhav_Nandhi_Vardhan_Resume.pdf`, generated from `scripts/resume.html`.
 
 ## Add a project
 

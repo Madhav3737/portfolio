@@ -10,7 +10,7 @@ export function SystemsBehindSoftware() {
     <section id="systems" className="section-glow border-t border-line/80 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
-          index="06"
+          index="07"
           eyebrow="Understanding the systems behind the software"
           title="From code to connected systems."
           description="AI and application work sit on top of operating systems, networks, packaging, automation, and inspection. This is how I map the rest of the stack — as sustained curiosity, not a second résumé."

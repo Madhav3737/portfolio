@@ -10,7 +10,7 @@ export function SelectedWork() {
     <section id="work" className="section-glow border-t border-line/80 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
-          index="03"
+          index="01"
           eyebrow="Selected work"
           title="Case studies, not thumbnail cards."
           description="Each project is described from the code and the role I actually had. Metrics from reports are left out unless they can be checked."

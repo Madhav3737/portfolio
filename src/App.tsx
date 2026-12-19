@@ -14,7 +14,7 @@ import { Toolkit } from './components/skills/Toolkit'
 
 export default function App() {
   return (
-  <>
+    <>
       <AmbientBackdrop />
       <a
         href="#main"
@@ -25,14 +25,14 @@ export default function App() {
       <SiteHeader />
       <main id="main" tabIndex={-1}>
         <Hero />
-        <About />
         <SelectedWork />
-        <EngineeringLab />
-        <PhysicalWorld />
-        <SystemsBehindSoftware />
-        <Toolkit />
         <Experience />
         <Education />
+        <Toolkit />
+        <About />
+        <EngineeringLab />
+        <SystemsBehindSoftware />
+        <PhysicalWorld />
         <Contact />
       </main>
       <SiteFooter />

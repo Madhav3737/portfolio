@@ -6,7 +6,7 @@ export function Toolkit() {
     <section id="toolkit" className="paper-band border-t border-ink/10 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
-          index="07"
+          index="04"
           eyebrow="Technical toolkit"
           title="Capabilities with evidence attached."
           description="No proficiency percentages. Each item points to work that actually used it."

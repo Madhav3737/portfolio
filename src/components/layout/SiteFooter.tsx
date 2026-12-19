@@ -27,6 +27,14 @@ export function SiteFooter() {
         <p>{site.name}</p>
         <div className="flex flex-wrap items-center gap-4">
           <LivePulse label="system ready" />
+          <a
+            href={site.resumePath}
+            target="_blank"
+            rel="noreferrer"
+            className="font-mono text-[11px] tracking-[0.14em] text-paper-dim uppercase hover:text-lime"
+          >
+            Resume (PDF)
+          </a>
           <p className="font-mono text-[11px] tracking-[0.14em] text-paper-dim uppercase">IST {time}</p>
           <a
             href="#top"

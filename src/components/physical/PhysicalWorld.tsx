@@ -16,7 +16,7 @@ export function PhysicalWorld() {
     <section id="physical" className="section-glow border-t border-line/80 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
-          index="05"
+          index="08"
           eyebrow="Beyond the screen"
           title="Engineering in the physical world."
           description="Software is only one layer. I also study how sensors, controllers, networks, and actuators let an intelligent system observe and change a real environment."
