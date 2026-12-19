@@ -89,16 +89,28 @@ export function SelectedWork() {
                     </div>
                     <div className="md:col-span-2 flex flex-wrap items-center justify-between gap-4">
                       <p className="font-mono text-[11px] tracking-[0.16em] text-mute uppercase">{project.status}</p>
-                      {project.github ? (
-                        <a
-                          href={project.github}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="inline-flex items-center gap-2 text-sm text-lime hover:underline"
-                        >
-                          View repository <ArrowUpRight size={16} />
-                        </a>
-                      ) : null}
+                      <div className="flex flex-wrap gap-4">
+                        {project.github ? (
+                          <a
+                            href={project.github}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="inline-flex items-center gap-2 text-sm text-lime hover:underline"
+                          >
+                            View repository <ArrowUpRight size={16} />
+                          </a>
+                        ) : null}
+                        {project.demo ? (
+                          <a
+                            href={project.demo}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="inline-flex items-center gap-2 text-sm text-lime hover:underline"
+                          >
+                            Open live demo <ArrowUpRight size={16} />
+                          </a>
+                        ) : null}
+                      </div>
                     </div>
                     {project.note ? <p className="md:col-span-2 text-sm text-mute">{project.note}</p> : null}
                     </div>
@@ -112,6 +124,24 @@ export function SelectedWork() {
           <p className="font-mono text-[11px] tracking-[0.18em] text-cobalt uppercase">Team note</p>
           <h3 className="mt-2 font-display text-2xl text-paper">{teamNote.title}</h3>
           <p className="mt-3 max-w-3xl text-sm leading-7 text-paper-dim">{teamNote.body}</p>
+          <div className="mt-4 flex flex-wrap gap-4">
+            <a
+              href={teamNote.github}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 text-sm text-lime hover:underline"
+            >
+              View repository <ArrowUpRight size={16} />
+            </a>
+            <a
+              href={teamNote.demo}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 text-sm text-lime hover:underline"
+            >
+              Open live simulation <ArrowUpRight size={16} />
+            </a>
+          </div>
         </aside>
       </div>
     </section>

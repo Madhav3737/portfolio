@@ -14,6 +14,7 @@ export type Project = {
   challenges: string[]
   status: ProjectStatus
   github?: string
+  demo?: string
   note?: string
 }
 
@@ -84,7 +85,8 @@ export const projects: Project[] = [
     ],
     status: 'Team academic project',
     github: 'https://github.com/AmanHemad/City-Cleanliness-Assessment-System',
-    note: 'Team repository. I am not the sole author of the full stack.',
+    demo: 'https://smart-city-clean.vercel.app/',
+    note: 'Team repository. I am not the sole author of the full stack. The live site is up, but the README states the YOLO service is not on that cloud deploy and a fallback score is used instead.',
   },
   {
     id: 'spam',
@@ -118,5 +120,7 @@ export const projects: Project[] = [
 
 export const teamNote = {
   title: 'AQVH 2025 · Bloch Busters',
-  body: 'I was a member of team Bloch Busters for the Amaravati Quantum Valley Hackathon problem on a BB84 quantum key distribution simulator. The local checkout no longer contains the simulator source, so this is recorded as team participation rather than a linked case study.',
+  body: 'I was a member of team Bloch Busters for the Amaravati Quantum Valley Hackathon problem on a BB84 quantum key distribution simulator. The public team repository is a React visualizer with a Qiskit and FastAPI backend. This stays a linked team hackathon note, not a sole-author case study.',
+  github: 'https://github.com/AmanHemad/BB84-simulaition',
+  demo: 'https://bb84-qkd-simulation-blochbusters.vercel.app/',
 }
