@@ -122,6 +122,14 @@ body {
   color: var(--color-cobalt-soft);
 }
 
+.terminal-panel {
+  background: color-mix(in srgb, var(--color-ink-soft) 88%, #000 12%);
+}
+
+.terminal-panel__chrome {
+  background: color-mix(in srgb, var(--color-panel) 55%, transparent);
+}
+
 .headline-accent {
   background: linear-gradient(100deg, var(--color-lime) 0%, var(--color-cobalt-soft) 100%);
   -webkit-background-clip: text;

@@ -6,7 +6,7 @@ export function Experience() {
     <section id="experience" className="section-glow border-t border-line/80 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
-          index="07"
+          index="08"
           eyebrow="Professional experience"
           title="Internship work, described without internals."
         />

@@ -6,6 +6,7 @@ import { EngineeringLab } from './components/engineering-lab/EngineeringLab'
 import { Experience } from './components/experience/Experience'
 import { Hero } from './components/hero/Hero'
 import { PhysicalWorld } from './components/physical/PhysicalWorld'
+import { SystemsBehindSoftware } from './components/systems/SystemsBehindSoftware'
 import { SiteFooter } from './components/layout/SiteFooter'
 import { SiteHeader } from './components/navigation/SiteHeader'
 import { SelectedWork } from './components/projects/SelectedWork'
@@ -28,6 +29,7 @@ export default function App() {
         <SelectedWork />
         <EngineeringLab />
         <PhysicalWorld />
+        <SystemsBehindSoftware />
         <Toolkit />
         <Experience />
         <Education />

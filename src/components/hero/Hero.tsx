@@ -6,7 +6,7 @@ import { GithubIcon, LinkedinIcon } from '../ui/BrandIcons'
 import { LivePulse } from '../ui/LivePulse'
 import { SystemDiagram } from './SystemDiagram'
 
-const studioSignals = ['RAG pipelines', 'Control loops', 'CV systems', 'Connected devices'] as const
+const studioSignals = ['RAG pipelines', 'Linux & networks', 'Delivery & tests', 'Connected devices'] as const
 
 export function Hero() {
   const reduced = usePrefersReducedMotion()

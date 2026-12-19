@@ -6,13 +6,13 @@ export function Contact() {
   return (
     <section id="contact" className="section-glow border-t border-line/80 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
-        <p className="font-mono text-[11px] tracking-[0.24em] text-lime uppercase">09 / Contact</p>
+        <p className="font-mono text-[11px] tracking-[0.24em] text-lime uppercase">10 / Contact</p>
         <h2 className="mt-4 max-w-3xl font-display text-4xl leading-[1.05] text-paper md:text-6xl">
           Have an interesting problem? I&apos;d love to explore it.
         </h2>
         <p className="mt-5 max-w-xl text-base leading-7 text-paper-dim">
-          Write if you want to talk about AI systems, connected devices, internships, or a collaboration that needs
-          someone willing to learn the missing pieces.
+          Write if you want to talk about AI systems, software delivery, networks, connected devices, internships, or a
+          collaboration that needs someone willing to learn the missing pieces.
         </p>
         <div className="mt-10 grid gap-4 md:grid-cols-3">
           <a href={`mailto:${site.email}`} className="glass-panel border border-line/80 p-5 transition-shadow hover:border-lime hover:shadow-[0_0_24px_rgba(214,255,74,0.15)]">

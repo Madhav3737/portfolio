@@ -33,6 +33,7 @@ Most copy lives in `src/data/`:
 - `projects.ts` — selected work
 - `explorations.ts` — Engineering Lab entries
 - `physical.ts` — physical-world section, feedback-loop scenarios, and the NodeMCU experiment
+- `systems.ts` — Linux profile, network flows, delivery pipeline, tools explored, engineering stack layers
 - `skills.ts` — toolkit groups
 - `experience.ts` — internship timeline
 - `education.ts` — education, coursework, achievements
