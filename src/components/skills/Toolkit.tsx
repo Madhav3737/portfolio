@@ -3,7 +3,7 @@ import { SectionHeading } from '../ui/SectionHeading'
 
 export function Toolkit() {
   return (
-    <section id="toolkit" className="paper-band border-t border-line/80 py-20 md:py-28">
+    <section id="toolkit" className="paper-band border-t border-ink/10 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
           index="07"

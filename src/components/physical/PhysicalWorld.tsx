@@ -32,9 +32,9 @@ export function PhysicalWorld() {
                   type="button"
                   aria-pressed={selected}
                   onClick={() => setActiveId(item.id)}
-                  className={`border-b border-line px-4 py-4 text-left transition-colors last:border-b-0 ${
+                  className={`list-nav-btn px-4 py-4 w-full ${
                     selected
-                      ? 'border-l-2 border-l-lime bg-lime/12 text-paper'
+                      ? 'border-l-lime bg-lime/12 text-paper'
                       : 'bg-ink-soft text-paper hover:border-l-lime/40 hover:bg-panel'
                   }`}
                 >

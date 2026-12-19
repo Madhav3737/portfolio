@@ -17,7 +17,7 @@ export default function App() {
   <>
       <AmbientBackdrop />
       <a
-        href="#work"
+        href="#main"
         className="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-[60] focus:bg-lime focus:px-3 focus:py-2 focus:text-ink"
       >
         Skip to work

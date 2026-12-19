@@ -64,9 +64,20 @@ export function SystemDiagram() {
           cy={`${activeIndex < 2 ? 28 : 72}%`}
         />
       </svg>
-      <div className="relative mb-5 flex items-center justify-between gap-3">
-        <p className="font-mono text-[11px] tracking-[0.22em] text-mute uppercase">Studio loop</p>
-        <LivePulse label={reduced || paused ? 'manual sketch' : 'live sketch'} />
+      <div className="relative mb-5 flex flex-wrap items-center justify-between gap-3">
+        <h3 className="panel-eyebrow">Studio loop</h3>
+        <div className="flex flex-wrap items-center gap-3">
+          {!reduced ? (
+            <button
+              type="button"
+              className="chip-live px-3 py-1 font-mono text-[10px] tracking-[0.14em] text-paper-dim uppercase hover:text-lime"
+              onClick={() => setPaused((value) => !value)}
+            >
+              {paused ? 'Resume auto-cycle' : 'Pause auto-cycle'}
+            </button>
+          ) : null}
+          <LivePulse label={reduced || paused ? 'manual sketch' : 'live sketch'} active={!reduced && !paused} />
+        </div>
       </div>
       <p className="chip-live relative mb-4 px-3 py-2 font-mono text-[10px] tracking-[0.12em] text-cobalt-soft uppercase" aria-hidden="true">
         {current.readout}
@@ -83,11 +94,7 @@ export function SystemDiagram() {
                 setPaused(true)
               }}
               aria-pressed={selected}
-              className={`min-h-24 border px-4 py-4 text-left transition-all duration-300 ${
-                selected
-                  ? 'border-lime bg-lime/15 text-paper shadow-[0_0_28px_rgba(214,255,74,0.35)]'
-                  : 'border-line bg-ink-soft/80 text-paper hover:border-cobalt/50 hover:shadow-[0_0_20px_rgba(107,140,255,0.15)]'
-              }`}
+              className="step-btn min-h-24 px-4 py-4"
             >
               <span className="font-mono text-[10px] tracking-[0.2em] uppercase opacity-70">0{index + 1}</span>
               <span className="mt-3 block font-display text-2xl">{node.label}</span>
@@ -96,15 +103,6 @@ export function SystemDiagram() {
         })}
       </div>
       <p className="relative mt-5 min-h-12 text-sm leading-6 text-paper-dim">{current.detail}</p>
-      {!reduced ? (
-        <button
-          type="button"
-          className="relative mt-4 font-mono text-[10px] tracking-[0.14em] text-mute uppercase hover:text-lime"
-          onClick={() => setPaused((value) => !value)}
-        >
-          {paused ? 'Resume auto-cycle' : 'Pause auto-cycle'}
-        </button>
-      ) : null}
     </div>
   )
 }

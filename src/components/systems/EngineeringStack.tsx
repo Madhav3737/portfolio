@@ -8,8 +8,8 @@ export function EngineeringStack() {
   if (!layer) return null
 
   return (
-    <div className="glass-panel border border-cobalt/25 p-5 md:p-7">
-      <p className="font-mono text-[11px] tracking-[0.22em] text-cobalt-soft uppercase">Engineering stack</p>
+    <div className="glass-panel border border-line/80 p-5 md:p-7">
+      <h3 className="panel-eyebrow text-cobalt-soft">Engineering stack</h3>
       <p className="mt-2 text-sm leading-7 text-paper-dim">
         Illustrative layers — how delivery, networking, and inspection connect to the code I write.
       </p>
@@ -22,11 +22,7 @@ export function EngineeringStack() {
               type="button"
               aria-pressed={selected}
               onClick={() => setLayerId(item.id)}
-              className={`border px-4 py-3 text-left transition-all ${
-                selected
-                  ? 'border-lime bg-panel shadow-[0_0_22px_rgba(107,140,255,0.12)]'
-                  : 'border-line bg-ink-soft/70 hover:border-cobalt/35'
-              }`}
+              className="step-btn px-4 py-3"
             >
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <span className="font-mono text-[10px] tracking-[0.18em] text-mute uppercase">L{index + 1}</span>

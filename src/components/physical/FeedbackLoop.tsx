@@ -39,7 +39,7 @@ export function FeedbackLoop() {
   return (
     <div ref={rootRef} className="glass-panel border border-line/80 p-5 md:p-7">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <p className="font-mono text-[11px] tracking-[0.22em] text-mute uppercase">Feedback loop</p>
+        <h3 className="panel-eyebrow">Feedback loop</h3>
         <div className="flex flex-wrap items-center gap-3">
           {!reduced ? (
             <button
@@ -50,7 +50,10 @@ export function FeedbackLoop() {
               {paused ? 'Resume flow' : 'Pause flow'}
             </button>
           ) : null}
-          <LivePulse label={reduced || paused ? 'manual trace' : 'signal flow'} />
+          <LivePulse
+            label={reduced || paused || !inView ? 'manual trace' : 'signal flow'}
+            active={!reduced && !paused && inView}
+          />
         </div>
       </div>
       <div className="mt-5 flex flex-wrap gap-2">
@@ -66,9 +69,7 @@ export function FeedbackLoop() {
                 setTick(0)
                 setPaused(true)
               }}
-              className={`border px-3 py-2 text-left text-sm transition-colors ${
-                selected ? 'border-lime bg-lime/15 text-paper shadow-[0_0_18px_rgba(214,255,74,0.2)]' : 'border-line text-paper-dim hover:border-cobalt/40'
-              }`}
+              className="toggle-chip px-3 py-2 text-left text-sm"
             >
               {item.title}
             </button>
@@ -105,11 +106,7 @@ export function FeedbackLoop() {
                     setTick(index)
                     setPaused(true)
                   }}
-                  className={`relative z-10 w-full border px-3 py-4 text-left transition-all duration-300 ${
-                    selected
-                      ? 'border-lime bg-panel text-paper shadow-[0_0_24px_rgba(214,255,74,0.2)]'
-                      : 'border-line bg-ink-soft/90 text-paper-dim hover:border-cobalt/40'
-                  }`}
+                  className="step-btn px-3 py-4"
                 >
                   <span className="font-mono text-[10px] tracking-[0.2em] uppercase opacity-70">0{index + 1}</span>
                   <span className="mt-2 block font-display text-xl text-paper">{stage.label}</span>

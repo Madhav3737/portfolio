@@ -11,6 +11,7 @@ export function NetworkFlow() {
   const active = stages.find((stage) => stage.id === activeId) ?? stages[0]
 
   const switchMode = (next: Mode) => {
+    if (next === mode) return
     setMode(next)
     const list = next === 'request' ? networkFlowStages : tcpIpLayers
     setActiveId(list[0]?.id ?? '')
@@ -19,27 +20,27 @@ export function NetworkFlow() {
   return (
     <div className="glass-panel border border-line/80 p-5 md:p-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <p className="font-mono text-[11px] tracking-[0.22em] text-mute uppercase">How traffic moves</p>
-        <LivePulse label="interactive trace" />
+        <h3 className="panel-eyebrow">How traffic moves</h3>
+        <LivePulse label="interactive trace" active />
       </div>
-      <div className="mt-4 flex flex-wrap gap-2">
+      <div className="mt-4 flex flex-wrap gap-2" role="tablist" aria-label="Network trace mode">
         <button
           type="button"
+          role="tab"
+          aria-selected={mode === 'request'}
           aria-pressed={mode === 'request'}
           onClick={() => switchMode('request')}
-          className={`chip-live px-3 py-1 font-mono text-[10px] tracking-[0.14em] uppercase ${
-            mode === 'request' ? 'border-lime text-lime' : 'text-paper-dim'
-          }`}
+          className="chip-live toggle-chip px-3 py-1 font-mono text-[10px] tracking-[0.14em] uppercase"
         >
           Request path
         </button>
         <button
           type="button"
+          role="tab"
+          aria-selected={mode === 'stack'}
           aria-pressed={mode === 'stack'}
           onClick={() => switchMode('stack')}
-          className={`chip-live px-3 py-1 font-mono text-[10px] tracking-[0.14em] uppercase ${
-            mode === 'stack' ? 'border-lime text-lime' : 'text-paper-dim'
-          }`}
+          className="chip-live toggle-chip px-3 py-1 font-mono text-[10px] tracking-[0.14em] uppercase"
         >
           TCP/IP layers
         </button>
@@ -55,11 +56,7 @@ export function NetworkFlow() {
                   type="button"
                   aria-pressed={selected}
                   onClick={() => setActiveId(stage.id)}
-                  className={`relative z-10 w-full border px-3 py-3 text-left transition-colors ${
-                    selected
-                      ? 'border-lime bg-lime/12 text-paper shadow-[0_0_20px_rgba(214,255,74,0.15)]'
-                      : 'border-line bg-ink-soft/80 text-paper-dim hover:border-cobalt/40'
-                  }`}
+                  className="step-btn px-3 py-3"
                 >
                   <span className="font-mono text-[10px] tracking-[0.2em] uppercase opacity-70">0{index + 1}</span>
                   <span className="mt-1 block font-display text-lg">{stage.label}</span>

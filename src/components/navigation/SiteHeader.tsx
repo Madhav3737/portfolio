@@ -39,7 +39,7 @@ export function SiteHeader() {
               <a
                 key={item.href}
                 href={item.href}
-                aria-current={current ? 'true' : undefined}
+                aria-current={current ? 'location' : undefined}
                 className={`nav-link rounded-sm px-1 py-2 font-mono text-[11px] tracking-[0.16em] uppercase ${
                   current ? 'nav-current-line text-lime' : 'text-paper-dim'
                 }`}

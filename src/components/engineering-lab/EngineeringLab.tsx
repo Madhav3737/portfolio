@@ -30,9 +30,9 @@ export function EngineeringLab() {
                   type="button"
                   onClick={() => setActiveId(item.id)}
                   aria-pressed={selected}
-                  className={`border-b border-line px-4 py-4 text-left transition-colors last:border-b-0 ${
+                  className={`list-nav-btn px-4 py-4 w-full ${
                     selected
-                      ? 'border-l-2 border-l-cobalt bg-cobalt/10 text-paper'
+                      ? 'border-l-cobalt bg-cobalt/10 text-paper'
                       : 'bg-ink-soft text-paper hover:border-l-cobalt/40 hover:bg-panel'
                   }`}
                 >

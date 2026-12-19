@@ -4,7 +4,7 @@ export function OutsideInTools() {
   return (
     <div className="space-y-4">
       <div>
-        <p className="font-mono text-[11px] tracking-[0.2em] text-lime uppercase">Understanding systems from the outside in</p>
+        <h3 className="panel-eyebrow text-lime">Understanding systems from the outside in</h3>
         <p className="mt-2 max-w-3xl text-sm leading-7 text-paper-dim">
           I am interested in how applications communicate, behave under inspection, and get tested — as exploration
           and learning, not as professional penetration testing or security research.

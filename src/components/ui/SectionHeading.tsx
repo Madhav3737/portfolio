@@ -21,7 +21,7 @@ export function SectionHeading({ index, eyebrow, title, description, tone = 'dar
       viewport={{ once: true, margin: '-8% 0px' }}
       transition={{ duration: 0.55, ease: 'easeOut' }}
     >
-      <p className={`font-mono text-xs tracking-[0.28em] uppercase ${light ? 'text-cobalt' : 'text-lime'}`}>{index}</p>
+      <p className={`font-mono text-xs tracking-[0.28em] uppercase ${light ? 'text-[#3d5bd6]' : 'text-lime'}`}>{index}</p>
       <div>
         <p className={`mb-3 font-mono text-[11px] tracking-[0.24em] uppercase ${light ? 'text-[#6a655c]' : 'text-mute'}`}>{eyebrow}</p>
         <h2 className={`font-display text-4xl leading-[1.05] md:text-5xl ${light ? 'text-ink' : 'text-paper'}`}>{title}</h2>

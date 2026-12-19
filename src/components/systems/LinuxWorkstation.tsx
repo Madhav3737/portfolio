@@ -2,7 +2,7 @@ import { linuxProfile } from '../../data/systems'
 
 export function LinuxWorkstation() {
   return (
-    <div className="terminal-panel glass-panel border border-line/80">
+    <div className="terminal-panel border border-line/80">
       <div className="terminal-panel__chrome flex items-center justify-between border-b border-line/80 px-4 py-3">
         <p className="font-mono text-[10px] tracking-[0.2em] text-mute uppercase">{linuxProfile.title}</p>
         <p className="font-mono text-[10px] text-cobalt-soft uppercase">profile — read only</p>
