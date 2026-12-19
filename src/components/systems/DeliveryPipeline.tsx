@@ -41,6 +41,7 @@ export function DeliveryPipeline() {
           {!reduced ? (
             <button
               type="button"
+              aria-pressed={paused}
               className="chip-live px-3 py-1 font-mono text-[10px] tracking-[0.14em] text-paper-dim uppercase hover:text-lime"
               onClick={() => setPaused((value) => !value)}
             >
@@ -71,7 +72,9 @@ export function DeliveryPipeline() {
           )
         })}
       </ol>
-      <p className="mt-4 min-h-16 text-sm leading-7 text-paper-dim">{stage.detail}</p>
+      <p className="mt-4 min-h-16 text-sm leading-7 text-paper-dim" aria-live="polite">
+        {stage.detail}
+      </p>
       <p className="mt-3 text-[11px] leading-6 text-mute">
         Explored with Docker, Jenkins, and GitHub Actions in learning and project contexts — not claimed production
         pipeline ownership.

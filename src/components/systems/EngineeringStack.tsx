@@ -33,14 +33,16 @@ export function EngineeringStack() {
           )
         })}
       </div>
-      <p className="mt-6 text-sm leading-7 text-paper-dim">{layer.detail}</p>
-      <ul className="mt-4 flex flex-wrap gap-2">
-        {layer.concepts.map((concept) => (
-          <li key={concept} className="border border-line/80 px-2 py-1 font-mono text-[10px] text-paper-dim">
-            {concept}
-          </li>
-        ))}
-      </ul>
+      <div key={layer.id}>
+        <p className="mt-6 text-sm leading-7 text-paper-dim">{layer.detail}</p>
+        <ul className="mt-4 flex flex-wrap gap-2">
+          {layer.concepts.map((concept) => (
+            <li key={concept} className="border border-line/80 px-2 py-1 font-mono text-[10px] text-paper-dim">
+              {concept}
+            </li>
+          ))}
+        </ul>
+      </div>
       <p className="mt-5 text-[11px] leading-6 text-mute">{systemsDisclaimer}</p>
     </div>
   )

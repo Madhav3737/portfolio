@@ -25,29 +25,42 @@ export function NetworkFlow() {
       </div>
       <div className="mt-4 flex flex-wrap gap-2" role="tablist" aria-label="Network trace mode">
         <button
+          id="network-flow-tab-request"
           type="button"
           role="tab"
           aria-selected={mode === 'request'}
           aria-pressed={mode === 'request'}
+          aria-controls="network-flow-panel"
           onClick={() => switchMode('request')}
           className="chip-live toggle-chip px-3 py-1 font-mono text-[10px] tracking-[0.14em] uppercase"
         >
           Request path
         </button>
         <button
+          id="network-flow-tab-stack"
           type="button"
           role="tab"
           aria-selected={mode === 'stack'}
           aria-pressed={mode === 'stack'}
+          aria-controls="network-flow-panel"
           onClick={() => switchMode('stack')}
           className="chip-live toggle-chip px-3 py-1 font-mono text-[10px] tracking-[0.14em] uppercase"
         >
           TCP/IP layers
         </button>
       </div>
-      <div className="relative mt-6">
+      <div
+        id="network-flow-panel"
+        role="tabpanel"
+        aria-labelledby={mode === 'request' ? 'network-flow-tab-request' : 'network-flow-tab-stack'}
+        className="relative mt-6"
+      >
         <div className="absolute top-5 right-2 left-2 hidden h-px bg-line md:block" aria-hidden="true" />
-        <ol className={`grid gap-2 ${stages.length === 4 ? 'md:grid-cols-4' : 'md:grid-cols-5'}`}>
+        <ol
+          role="group"
+          aria-label="Trace stages"
+          className={`grid gap-2 ${stages.length === 4 ? 'md:grid-cols-4' : 'md:grid-cols-5'}`}
+        >
           {stages.map((stage, index) => {
             const selected = stage.id === active?.id
             return (

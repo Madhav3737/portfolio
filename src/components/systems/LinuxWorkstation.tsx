@@ -4,8 +4,8 @@ export function LinuxWorkstation() {
   return (
     <div className="terminal-panel border border-line/80">
       <div className="terminal-panel__chrome flex items-center justify-between border-b border-line/80 px-4 py-3">
-        <p className="font-mono text-[10px] tracking-[0.2em] text-mute uppercase">{linuxProfile.title}</p>
-        <p className="font-mono text-[10px] text-cobalt-soft uppercase">profile — read only</p>
+        <h3 className="panel-eyebrow">{linuxProfile.title}</h3>
+        <p className="panel-eyebrow text-cobalt-soft normal-case">profile — read only</p>
       </div>
       <div className="space-y-3 px-4 py-5 font-mono text-sm leading-7">
         <p className="text-paper-dim">{linuxProfile.summary}</p>

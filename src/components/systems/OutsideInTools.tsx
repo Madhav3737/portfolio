@@ -13,15 +13,17 @@ export function OutsideInTools() {
       <ul className="grid gap-3 md:grid-cols-2">
         {outsideInTools.map((tool) => (
           <li key={tool.id} className="glass-panel border border-line/80 p-4">
-            <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h3 className="font-display text-xl text-paper">{tool.name}</h3>
-              <span className="font-mono text-[10px] tracking-[0.16em] text-cobalt-soft uppercase">{tool.role}</span>
-            </div>
-            <ul className="mt-3 space-y-2 text-sm leading-6 text-paper-dim">
+            <article>
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <h4 className="font-display text-xl text-paper">{tool.name}</h4>
+                <span className="font-mono text-[10px] tracking-[0.16em] text-cobalt-soft uppercase">{tool.role}</span>
+              </div>
+              <ul className="mt-3 space-y-2 text-sm leading-6 text-paper-dim" aria-label={`${tool.name} learning notes`}>
               {tool.points.map((point) => (
                 <li key={point}>— {point}</li>
               ))}
-            </ul>
+              </ul>
+            </article>
           </li>
         ))}
       </ul>
