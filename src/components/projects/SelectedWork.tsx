@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight, ChevronDown } from 'lucide-react'
 import { projects, teamNote } from '../../data/projects'
 import { SectionHeading } from '../ui/SectionHeading'
 
@@ -7,7 +7,7 @@ export function SelectedWork() {
   const [openId, setOpenId] = useState(projects[0]?.id ?? '')
 
   return (
-    <section id="work" className="border-t border-line py-20 md:py-28">
+    <section id="work" className="section-glow border-t border-line/80 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
           index="03"
@@ -19,7 +19,13 @@ export function SelectedWork() {
           {projects.map((project) => {
             const open = openId === project.id
             return (
-              <article key={project.id} className="border border-line bg-ink-soft">
+              <article
+                key={project.id}
+                className={`glass-panel relative border border-line/80 bg-ink-soft/70 transition-shadow hover:shadow-[0_0_28px_rgba(107,140,255,0.12)] ${
+                  open ? 'shadow-[0_0_32px_rgba(214,255,74,0.12)]' : ''
+                }`}
+              >
+                {open ? <span className="absolute top-0 left-0 h-full w-1 bg-lime" aria-hidden="true" /> : null}
                 <button
                   type="button"
                   className="grid w-full gap-4 px-5 py-6 text-left md:grid-cols-[80px_1fr_auto] md:items-center md:px-8"
@@ -33,12 +39,14 @@ export function SelectedWork() {
                     <span className="mt-2 block font-display text-3xl text-paper md:text-4xl">{project.title}</span>
                     <span className="mt-3 block max-w-3xl text-sm leading-6 text-paper-dim">{project.summary}</span>
                   </span>
-                  <span className="font-mono text-[11px] tracking-[0.16em] text-paper-dim uppercase">
+                  <span className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.16em] text-paper-dim uppercase">
                     {open ? 'Close' : 'Open'}
+                    <ChevronDown size={14} className={`transition-transform duration-300 ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
                   </span>
                 </button>
-                {open ? (
-                  <div id={`${project.id}-details`} className="grid gap-8 border-t border-line px-5 py-8 md:grid-cols-2 md:px-8">
+                <div className="expand-panel border-t border-line/80" data-open={open}>
+                  <div className="expand-panel__inner">
+                    <div id={`${project.id}-details`} className="grid gap-8 px-5 py-8 md:grid-cols-2 md:px-8">
                     <div>
                       <h3 className="font-mono text-[11px] tracking-[0.18em] text-lime uppercase">Problem</h3>
                       <p className="mt-3 text-sm leading-7 text-paper-dim">{project.problem}</p>
@@ -71,7 +79,10 @@ export function SelectedWork() {
                     </div>
                     <div className="md:col-span-2 flex flex-wrap items-center gap-3">
                       {project.stack.map((item) => (
-                        <span key={item} className="border border-line px-3 py-1 font-mono text-[11px] text-paper-dim">
+                        <span
+                          key={item}
+                          className="border border-cobalt/30 bg-cobalt/10 px-3 py-1 font-mono text-[11px] text-cobalt-soft"
+                        >
                           {item}
                         </span>
                       ))}
@@ -90,8 +101,9 @@ export function SelectedWork() {
                       ) : null}
                     </div>
                     {project.note ? <p className="md:col-span-2 text-sm text-mute">{project.note}</p> : null}
+                    </div>
                   </div>
-                ) : null}
+                </div>
               </article>
             )
           })}

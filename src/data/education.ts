@@ -24,6 +24,7 @@ export const coursework = [
   'Database Management Systems',
   'Machine Learning',
   'Introduction to LLMs',
+  'Introduction to Internet of Things',
 ] as const
 
 export const achievements = [

@@ -54,6 +54,18 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
+    id: 'physical',
+    title: 'Connected & Physical Systems',
+    summary: 'IoT and control concepts from coursework, plus one compiled microcontroller experiment.',
+    items: [
+      { name: 'IoT architecture', evidence: 'NPTEL Introduction to Internet of Things notes' },
+      { name: 'Sensing and actuation', evidence: 'IoT course notes on sensors, transducers, and actuators' },
+      { name: 'MQTT / constrained protocols', evidence: 'IoT networking notes: MQTT, CoAP, 6LoWPAN' },
+      { name: 'ESP8266 / NodeMCU', evidence: 'PlatformIO LED-control firmware' },
+      { name: 'Digital logic', evidence: 'DLD coursework' },
+    ],
+  },
+  {
     id: 'infra',
     title: 'Infrastructure & Tools',
     summary: 'The working environment around the applications.',

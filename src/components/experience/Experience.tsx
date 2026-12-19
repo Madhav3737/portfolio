@@ -3,15 +3,15 @@ import { SectionHeading } from '../ui/SectionHeading'
 
 export function Experience() {
   return (
-    <section id="experience" className="border-t border-line py-20 md:py-28">
+    <section id="experience" className="section-glow border-t border-line/80 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <SectionHeading
-          index="06"
+          index="07"
           eyebrow="Professional experience"
           title="Internship work, described without internals."
         />
         <div className="grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
-          <article className="border border-line bg-panel p-6 md:p-8">
+          <article className="glass-panel border border-line/80 p-6 md:p-8">
             <p className="font-mono text-[11px] tracking-[0.18em] text-lime uppercase">{experience.period}</p>
             <h3 className="mt-3 font-display text-3xl text-paper">{experience.role}</h3>
             <p className="mt-2 text-paper-dim">

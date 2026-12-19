@@ -32,6 +32,7 @@ Most copy lives in `src/data/`:
 - `site.ts` — name, headline, email, GitHub, LinkedIn, location
 - `projects.ts` — selected work
 - `explorations.ts` — Engineering Lab entries
+- `physical.ts` — physical-world section, feedback-loop scenarios, and the NodeMCU experiment
 - `skills.ts` — toolkit groups
 - `experience.ts` — internship timeline
 - `education.ts` — education, coursework, achievements
