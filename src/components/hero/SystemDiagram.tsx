@@ -4,28 +4,28 @@ import { LivePulse } from '../ui/LivePulse'
 
 const nodes = [
   {
-    id: 'retrieve',
-    label: 'Retrieve',
-    detail: 'Ground answers in source notes before generation.',
-    readout: 'state retrieve · grounded 3/3 · latency 42ms',
+    id: 'learn',
+    label: 'Learn',
+    detail: 'Start with the question, the notes, and the missing pieces.',
+    readout: 'state learn · notes open · questions queued',
   },
   {
-    id: 'constrain',
-    label: 'Constrain',
-    detail: 'Keep safety rules beside the model, not after the demo.',
-    readout: 'state constrain · policy loaded · rules on',
+    id: 'apply',
+    label: 'Apply',
+    detail: 'Use what I just learned on a real problem, with the limits in view.',
+    readout: 'state apply · idea mapped · limits on',
   },
   {
     id: 'build',
     label: 'Build',
-    detail: 'Turn the idea into an API, a store, and an interface.',
+    detail: 'Turn that into software I can run, inspect, and improve.',
     readout: 'state build · api ready · store online',
   },
   {
     id: 'check',
     label: 'Check',
-    detail: 'Ask whether the system is ready, not only whether it ran.',
-    readout: 'state check · evals queued · launch gate',
+    detail: 'Ask whether it is actually ready, not only whether it ran.',
+    readout: 'state check · tests queued · launch gate',
   },
 ] as const
 
@@ -33,7 +33,7 @@ const cycleMs = 2600
 
 export function SystemDiagram() {
   const reduced = usePrefersReducedMotion()
-  const [active, setActive] = useState<(typeof nodes)[number]['id']>('retrieve')
+  const [active, setActive] = useState<(typeof nodes)[number]['id']>('learn')
   const [paused, setPaused] = useState(false)
   const current = nodes.find((node) => node.id === active) ?? nodes[0]
   const activeIndex = nodes.findIndex((node) => node.id === active)
@@ -82,7 +82,7 @@ export function SystemDiagram() {
       <p className="chip-live relative mb-4 px-3 py-2 font-mono text-[10px] tracking-[0.12em] text-cobalt-soft uppercase" aria-hidden="true">
         {current.readout}
       </p>
-      <div className="relative grid grid-cols-2 gap-3" role="group" aria-label="Studio workflow steps">
+      <div className="relative grid grid-cols-2 gap-3" role="group" aria-label="Learn, apply, build, and check">
         {nodes.map((node, index) => {
           const selected = node.id === active
           return (
